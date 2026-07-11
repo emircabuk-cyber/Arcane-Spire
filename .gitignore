@@ -1,0 +1,19 @@
+# Compiled class files
+bin/
+*.class
+
+# Save files
+sav/
+*.properties
+
+# IDE files
+.project
+.classpath
+.settings/
+.idea/
+*.iml
+*.iws
+
+# OS files
+Thumbs.db
+Desktop.ini
